@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="shieldGrad" x1="16" y1="12" x2="104" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <path d="M60 10L18 26v30c0 28 18 47 42 54 24-7 42-26 42-54V26L60 10z" fill="#0d0d17" stroke="url(#shieldGrad)" stroke-width="4"/>
+  <!-- Graduation Cap -->
+  <polygon points="60,36 32,48 60,60 88,48" fill="#f4f4f5"/>
+  <path d="M42 54v14c0 5 8 10 18 10s18-5 18-10V54l-18 8-18-8z" fill="#cbd5e1"/>
+  <path d="M84 50v18" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="84" cy="70" r="3" fill="#38bdf8"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <defs>
+    <linearGradient id="bgT" x1="0" y1="0" x2="320" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#06070c"/>
+    </linearGradient>
+    <radialGradient id="glowT" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="320" rx="28" fill="url(#bgT)"/>
+  <rect width="320" height="320" rx="28" fill="url(#glowT)"/>
+  <!-- Blazer & Shirt -->
+  <path d="M56 320c10-60 50-90 104-90s94 30 104 90H56z" fill="#1e293b"/>
+  <path d="M130 230l30 58 30-58c-9-3-19-5-30-5s-21 2-30 5z" fill="#f4f4f5"/>
+  <path d="M154 238h12l4 50-10 14-10-14 4-50z" fill="#0284c7"/>
+  <!-- Neck & Head -->
+  <rect x="143" y="182" width="34" height="48" rx="14" fill="#d49e7c"/>
+  <ellipse cx="160" cy="140" rx="50" ry="58" fill="#dfb08e"/>
+  <!-- Hair -->
+  <path d="M108 134c0-44 22-66 52-66s52 22 52 66c-8-22-24-32-52-32s-44 10-52 32z" fill="#18181b"/>
+  <!-- Modern Thin Glasses -->
+  <rect x="122" y="128" width="31" height="20" rx="5" stroke="#38bdf8" stroke-width="2.2" fill="#0c4a6e" fill-opacity="0.18"/>
+  <rect x="167" y="128" width="31" height="20" rx="5" stroke="#38bdf8" stroke-width="2.2" fill="#0c4a6e" fill-opacity="0.18"/>
+  <path d="M153 137h14" stroke="#38bdf8" stroke-width="2.2"/>
+  <!-- Eyes & Beard -->
+  <circle cx="137" cy="138" r="3.5" fill="#18181b"/>
+  <circle cx="182" cy="138" r="3.5" fill="#18181b"/>
+  <path d="M126 168c10 18 58 18 68 0" stroke="#27272a" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <path d="M148 166c8 5 16 5 24 0" stroke="#8a4e39" stroke-width="2.8" stroke-linecap="round"/>
+</svg>

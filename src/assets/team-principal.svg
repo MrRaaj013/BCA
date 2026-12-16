@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <defs>
+    <linearGradient id="bgP" x1="0" y1="0" x2="320" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141428"/>
+      <stop offset="100%" stop-color="#07070d"/>
+    </linearGradient>
+    <radialGradient id="glowP" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="320" rx="28" fill="url(#bgP)"/>
+  <rect width="320" height="320" rx="28" fill="url(#glowP)"/>
+  <!-- Suit & Tie -->
+  <path d="M52 320c10-62 52-92 108-92s98 30 108 92H52z" fill="#181826"/>
+  <path d="M126 228l34 62 34-62c-10-4-22-6-34-6s-24 2-34 6z" fill="#e4e4e7"/>
+  <path d="M153 236h14l5 54-12 18-12-18 5-54z" fill="#4f46e5"/>
+  <path d="M126 228l-28 16 26 76h24l-22-92zm68 0l28 16-26 76h-24l22-92z" fill="#232338"/>
+  <!-- Neck & Head -->
+  <rect x="142" y="182" width="36" height="48" rx="14" fill="#d9a484"/>
+  <ellipse cx="160" cy="140" rx="52" ry="60" fill="#e2b091"/>
+  <!-- Hair (Silver/Dark distinguished) -->
+  <path d="M108 134c0-42 22-64 52-64s52 22 52 64c-6-20-24-30-52-30s-46 10-52 30z" fill="#27272a"/>
+  <path d="M112 118c10-22 28-32 48-32 18 0 34 8 44 26-12-10-28-14-44-14-18 0-34 6-48 20z" fill="#52525b"/>
+  <!-- Glasses -->
+  <rect x="120" y="128" width="32" height="22" rx="6" stroke="#a5b4fc" stroke-width="2.5" fill="#1e1b4b" fill-opacity="0.2"/>
+  <rect x="168" y="128" width="32" height="22" rx="6" stroke="#a5b4fc" stroke-width="2.5" fill="#1e1b4b" fill-opacity="0.2"/>
+  <path d="M152 138h16" stroke="#a5b4fc" stroke-width="2.5"/>
+  <!-- Eyes & Smile -->
+  <circle cx="136" cy="139" r="3.5" fill="#18181b"/>
+  <circle cx="184" cy="139" r="3.5" fill="#18181b"/>
+  <path d="M148 168c8 6 16 6 24 0" stroke="#9a5b44" stroke-width="3" stroke-linecap="round"/>
+  <path d="M142 158c10-3 26-3 36 0" stroke="#3f3f46" stroke-width="3" stroke-linecap="round"/>
+</svg>
